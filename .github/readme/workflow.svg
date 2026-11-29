@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#06b6d4"/></marker>
+<radialGradient id="dot"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#06b6d4"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+<style>
+.f{fill:none;stroke:#06b6d4;stroke-width:2.4;stroke-dasharray:8 7;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-30}}
+.p{animation:glow 4.0s ease-in-out infinite;stroke-opacity:.45}
+@keyframes glow{0%,100%{stroke-opacity:.45;stroke-width:2}12%{stroke-opacity:1;stroke-width:3.5}30%{stroke-opacity:.45;stroke-width:2}}
+.n{font:600 14.5px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#e6edf3}
+.k{font:700 12px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#0d1117}
+.h{font:700 13px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#8b949e;letter-spacing:3px}
+</style>
+</defs>
+<rect width="1000" height="200" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text class="h" x="40" y="36">WORKFLOW</text>
+<rect x="40" y="44" width="70" height="3" rx="2" fill="#7c3aed"><animate attributeName="width" values="20;110;20" dur="4s" repeatCount="indefinite"/></rect>
+<path class="f" d="M236,112 L276,112" marker-end="url(#ar)"/><path class="f" d="M477,112 L517,112" marker-end="url(#ar)"/><path class="f" d="M718,112 L758,112" marker-end="url(#ar)"/>
+<circle r="9" fill="url(#dot)"><animateMotion dur="4.0s" repeatCount="indefinite" path="M138,112 L379,112 L621,112 L862,112"/></circle>
+<g><rect x="40" y="70" width="196" height="84" rx="14" fill="#161b22" stroke="#7c3aed" stroke-width="2" class="p" style="animation-delay:0.00s"/>
+<circle cx="56" cy="70" r="12" fill="#7c3aed"/><text class="k" x="56" y="74" text-anchor="middle">1</text><text class="n" x="138" y="117" text-anchor="middle">Customer scans QR</text></g><g><rect x="282" y="70" width="196" height="84" rx="14" fill="#161b22" stroke="#06b6d4" stroke-width="2" class="p" style="animation-delay:1.00s"/>
+<circle cx="298" cy="70" r="12" fill="#06b6d4"/><text class="k" x="298" y="74" text-anchor="middle">2</text><text class="n" x="379" y="117" text-anchor="middle">Landing page opens</text></g><g><rect x="523" y="70" width="196" height="84" rx="14" fill="#161b22" stroke="#7c3aed" stroke-width="2" class="p" style="animation-delay:2.00s"/>
+<circle cx="539" cy="70" r="12" fill="#7c3aed"/><text class="k" x="539" y="74" text-anchor="middle">3</text><text class="n" x="621" y="117" text-anchor="middle">Tap review button</text></g><g><rect x="764" y="70" width="196" height="84" rx="14" fill="#161b22" stroke="#06b6d4" stroke-width="2" class="p" style="animation-delay:3.00s"/>
+<circle cx="780" cy="70" r="12" fill="#06b6d4"/><text class="k" x="780" y="74" text-anchor="middle">4</text><text class="n" x="862" y="117" text-anchor="middle">Google review opens</text></g>
+</svg>
